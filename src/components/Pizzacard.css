@@ -1,0 +1,59 @@
+.pizza-card {
+  width: 260px;
+  margin: 40px auto;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.pizza-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.pizza-title {
+  font-size: 1.4rem;
+  margin: 8px 0;
+}
+
+.pizza-desc {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.pizza-price {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.pizza-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.pizza-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  background-color: #ffcc00;
+}
+
+.pizza-count {
+  min-width: 24px;
+  font-size: 1.2rem;
+}
+
+.pizza-total {
+  font-weight: 500;
+}
